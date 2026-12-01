@@ -1,0 +1,6 @@
+{
+  "name": "Cinemotion Studio",
+  "description": "100% offline multi-track video editing studio with keyframe animation, color grading, chroma key, audio mixing, and local rendering.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
